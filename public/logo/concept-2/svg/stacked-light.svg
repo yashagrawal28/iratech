@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230" width="300" height="230">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;600&amp;family=Manrope:wght@600;800&amp;display=swap');
+    </style>
+  </defs>
+  
+  <g transform="translate(90, 16)">
+    
+  <g class="symbol-c2">
+    <!-- 'I' Column -->
+    <rect x="24" y="32" width="18" height="68" rx="2" fill="#C6A15B" />
+    <!-- 'T' Cantilever Crossbar (extending rightward to represent Growth) -->
+    <rect x="24" y="16" width="76" height="12" rx="2" fill="#202124" />
+    <!-- 'T' Descending Pillar -->
+    <rect x="66" y="28" width="16" height="72" rx="2" fill="#202124" />
+    <!-- Subtle luxury accent: floating gold nodule/horizon point -->
+    <circle cx="94" cy="22" r="3" fill="#C6A15B" />
+  </g>
+
+  </g>
+  
+  <g class="wordmark-stacked" transform="translate(150, 150)">
+    <!-- IRA TECH Centered -->
+    <text x="0" y="24" text-anchor="middle" font-family="'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="34" font-weight="800" letter-spacing="0.1em" fill="#202124">
+      IRA <tspan font-weight="600" fill="#C6A15B">TECH</tspan>
+    </text>
+    <!-- Tagline Centered -->
+    <text x="0" y="48" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10" font-weight="600" letter-spacing="0.24em" fill="#202124" opacity="0.75">
+      DIGITAL SOLUTIONS. BUILT FOR GROWTH.
+    </text>
+  </g>
+
+</svg>

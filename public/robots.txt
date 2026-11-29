@@ -1,0 +1,7 @@
+# Robots.txt for IRA TECH (https://iratech.agency)
+User-agent: *
+Allow: /
+Disallow: /design-system
+
+Sitemap: https://iratech.agency/sitemap.xml
+

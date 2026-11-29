@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  
+  
+  <g class="symbol-c2">
+    <!-- 'I' Column -->
+    <rect x="24" y="32" width="18" height="68" rx="2" fill="#C6A15B" />
+    <!-- 'T' Cantilever Crossbar (extending rightward to represent Growth) -->
+    <rect x="24" y="16" width="76" height="12" rx="2" fill="#202124" />
+    <!-- 'T' Descending Pillar -->
+    <rect x="66" y="28" width="16" height="72" rx="2" fill="#202124" />
+    <!-- Subtle luxury accent: floating gold nodule/horizon point -->
+    <circle cx="94" cy="22" r="3" fill="#C6A15B" />
+  </g>
+
+</svg>

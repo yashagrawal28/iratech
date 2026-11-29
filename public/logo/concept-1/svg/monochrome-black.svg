@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" width="520" height="120">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;600&amp;family=Manrope:wght@600;800&amp;display=swap');
+    </style>
+  </defs>
+  
+  <g transform="translate(8, 0)">
+    
+  <g class="symbol-c1">
+    <!-- 'I' Monolith Pillar with angled dynamic cut -->
+    <path d="M 22 42 L 46 26 L 46 102 L 22 102 Z" fill="#000000" />
+    <!-- 'T' Crossbar and Stem with complementary negative space slit -->
+    <path d="M 54 20 L 102 20 L 102 44 L 88 44 L 88 102 L 64 102 L 64 44 L 54 44 Z" fill="#000000" />
+    <!-- Architectural Micro-accent / Growth Indicator -->
+    <polygon points="22,34 34,26 46,26 34,34" fill="#000000" opacity="0.85" />
+  </g>
+
+  </g>
+  
+  <g class="wordmark" transform="translate(136, 42)">
+    <!-- IRA -->
+    <text x="0" y="32" font-family="'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="34" font-weight="800" letter-spacing="0.08em" fill="#000000">IRA</text>
+    <!-- Separator Diamond -->
+    <polygon points="76,21 80,17 84,21 80,25" fill="#000000" />
+    <!-- TECH -->
+    <text x="94" y="32" font-family="'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="34" font-weight="600" letter-spacing="0.12em" fill="#000000">TECH</text>
+    <!-- Tagline -->
+    <text x="2" y="54" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.22em" fill="#000000" opacity="0.75">DIGITAL SOLUTIONS. BUILT FOR GROWTH.</text>
+  </g>
+
+</svg>

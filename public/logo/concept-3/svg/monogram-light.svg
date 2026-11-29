@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  
+  
+  <g class="symbol-c3">
+    <!-- 'I' Foundation Column -->
+    <path d="M 22 46 L 46 46 L 46 102 L 22 102 Z" fill="#C6A15B" />
+    <!-- 'T' Top Lintel / Roof Beam (Primary Facing) -->
+    <path d="M 18 20 L 102 20 L 102 38 L 18 38 Z" fill="#202124" />
+    <!-- 'T' Architectural Keystone Stem -->
+    <path d="M 54 38 L 78 38 L 78 102 L 54 102 Z" fill="#202124" />
+    <!-- Top Chamfer Facet (Reflective Plane in Soft Gold) -->
+    <polygon points="18,20 28,14 106,14 102,20" fill="#E4C98A" />
+    <!-- Right Bevel Facet -->
+    <polygon points="102,20 106,14 106,32 102,38" fill="#C6A15B" opacity="0.9" />
+    <!-- Interlocking Keystone Connector -->
+    <polygon points="46,46 54,38 54,54 46,62" fill="#C6A15B" opacity="0.6" />
+  </g>
+
+</svg>

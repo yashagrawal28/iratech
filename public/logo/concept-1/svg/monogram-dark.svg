@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  
+  
+  <g class="symbol-c1">
+    <!-- 'I' Monolith Pillar with angled dynamic cut -->
+    <path d="M 22 42 L 46 26 L 46 102 L 22 102 Z" fill="#C6A15B" />
+    <!-- 'T' Crossbar and Stem with complementary negative space slit -->
+    <path d="M 54 20 L 102 20 L 102 44 L 88 44 L 88 102 L 64 102 L 64 44 L 54 44 Z" fill="#FFFFFF" />
+    <!-- Architectural Micro-accent / Growth Indicator -->
+    <polygon points="22,34 34,26 46,26 34,34" fill="#C6A15B" opacity="0.85" />
+  </g>
+
+</svg>

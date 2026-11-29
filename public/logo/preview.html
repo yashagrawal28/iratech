@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IRA TECH — Brand Identity & Logo Concepts Presentation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold: #C6A15B;
+      --soft-gold: #E4C98A;
+      --charcoal: #202124;
+      --warm-white: #FAF9F6;
+      --pure-white: #FFFFFF;
+      --warm-grey: #77736C;
+      --light-border: #E9E5DC;
+      --dark-card: #282a2e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--warm-white);
+      color: var(--charcoal);
+      line-height: 1.6;
+      padding-bottom: 80px;
+    }
+
+    header {
+      background-color: var(--charcoal);
+      color: var(--pure-white);
+      padding: 60px 32px 48px;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background-color: rgba(198, 161, 91, 0.15);
+      color: var(--gold);
+      border: 1px solid rgba(198, 161, 91, 0.3);
+      margin-bottom: 16px;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+    }
+
+    header h1 {
+      font-size: 42px;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+      color: var(--pure-white);
+    }
+
+    header p {
+      font-size: 18px;
+      color: #b0aba3;
+      max-width: 720px;
+    }
+
+    /* Concept Navigation Tabs */
+    .nav-tabs {
+      display: flex;
+      gap: 12px;
+      margin: 40px 0 32px;
+      border-bottom: 1px solid var(--light-border);
+      padding-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 10px 22px;
+      background: var(--pure-white);
+      border: 1px solid var(--light-border);
+      border-radius: 8px;
+      cursor: pointer;
+      color: var(--charcoal);
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .tab-btn.active {
+      background: var(--charcoal);
+      color: var(--pure-white);
+      border-color: var(--charcoal);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    }
+
+    /* Concept Card Section */
+    .concept-panel {
+      display: none;
+    }
+
+    .concept-panel.active {
+      display: block;
+      animation: fadeIn 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .concept-header {
+      background: var(--pure-white);
+      padding: 32px;
+      border-radius: 14px;
+      border: 1px solid var(--light-border);
+      margin-bottom: 32px;
+    }
+
+    .concept-title {
+      font-size: 28px;
+      margin-bottom: 8px;
+      color: var(--charcoal);
+    }
+
+    .concept-desc {
+      font-size: 16px;
+      color: var(--warm-grey);
+      margin-bottom: 20px;
+      max-width: 900px;
+    }
+
+    .specs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      background: var(--warm-white);
+      padding: 20px;
+      border-radius: 10px;
+      font-size: 13.5px;
+    }
+
+    .specs-item strong {
+      display: block;
+      color: var(--charcoal);
+      font-family: 'Manrope', sans-serif;
+      margin-bottom: 4px;
+    }
+
+    /* Display Grids */
+    .section-title {
+      font-size: 20px;
+      margin: 36px 0 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--light-border);
+    }
+
+    .preview-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+
+    @media (max-width: 860px) {
+      .preview-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .canvas-card {
+      border-radius: 14px;
+      padding: 36px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 220px;
+      position: relative;
+      border: 1px solid var(--light-border);
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    }
+
+    .canvas-card.light {
+      background-color: var(--warm-white);
+    }
+
+    .canvas-card.dark {
+      background-color: var(--charcoal);
+      border-color: #383a3f;
+    }
+
+    .canvas-card.pure {
+      background-color: var(--pure-white);
+    }
+
+    .canvas-card img, .canvas-card svg {
+      max-width: 90%;
+      height: auto;
+      transition: transform 0.2s ease;
+    }
+
+    .canvas-card:hover img, .canvas-card:hover svg {
+      transform: scale(1.02);
+    }
+
+    .card-label {
+      position: absolute;
+      top: 12px;
+      left: 14px;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-weight: 600;
+      opacity: 0.7;
+    }
+
+    .canvas-card.light .card-label {
+      color: var(--warm-grey);
+    }
+
+    .canvas-card.dark .card-label {
+      color: #9e9a93;
+    }
+
+    /* Scaling / Favicon Test Strip */
+    .scale-strip {
+      background: var(--pure-white);
+      border: 1px solid var(--light-border);
+      border-radius: 14px;
+      padding: 24px 32px;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    .scale-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .scale-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--charcoal);
+      border-radius: 6px;
+      padding: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .scale-box.light-mode {
+      background: var(--warm-white);
+      border: 1px solid var(--light-border);
+    }
+
+    .scale-meta {
+      font-size: 11px;
+      color: var(--warm-grey);
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* Browser Mockup */
+    .browser-mock {
+      background: #e8e6e1;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--light-border);
+      margin-top: 16px;
+    }
+
+    .browser-bar {
+      height: 36px;
+      background: #d8d5ce;
+      display: flex;
+      align-items: center;
+      padding: 0 14px;
+      gap: 8px;
+    }
+
+    .mock-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #bbb6ac;
+    }
+
+    .browser-tab {
+      background: var(--pure-white);
+      height: 28px;
+      padding: 0 14px;
+      border-radius: 6px 6px 0 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11.5px;
+      color: var(--charcoal);
+      font-weight: 500;
+      margin-left: 12px;
+    }
+
+    .browser-content {
+      background: var(--pure-white);
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* Comparison Table */
+    .comp-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--pure-white);
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--light-border);
+      margin: 32px 0;
+    }
+
+    .comp-table th, .comp-table td {
+      padding: 16px 20px;
+      text-align: left;
+      font-size: 14px;
+      border-bottom: 1px solid var(--light-border);
+    }
+
+    .comp-table th {
+      background: var(--charcoal);
+      color: var(--pure-white);
+      font-family: 'Manrope', sans-serif;
+      font-weight: 600;
+    }
+
+    .comp-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .asset-links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+
+    .asset-btn {
+      font-size: 12px;
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: var(--warm-white);
+      color: var(--charcoal);
+      border: 1px solid var(--light-border);
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+
+    .asset-btn:hover {
+      background: var(--gold);
+      color: var(--pure-white);
+      border-color: var(--gold);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="badge">Official Brand Identity Presentation</div>
+      <h1>IRA TECH — Brand Logo Identity Concepts</h1>
+      <p>Premium International Technology Agency &bull; Digital Solutions. Built for Growth.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Concept Switcher Navigation -->
+    <div class="nav-tabs">
+      <button class="tab-btn active" onclick="switchConcept('concept-1')">Concept 1: The Geometric Nexus</button>
+      <button class="tab-btn" onclick="switchConcept('concept-2')">Concept 2: The Continuous Horizon</button>
+      <button class="tab-btn" onclick="switchConcept('concept-3')">Concept 3: The Architectural Keystone</button>
+      <button class="tab-btn" onclick="switchConcept('matrix')">Side-by-Side Comparison Matrix</button>
+    </div>
+
+    <!-- ==================================================== -->
+    <!-- CONCEPT 1 -->
+    <!-- ==================================================== -->
+    <div id="concept-1" class="concept-panel active">
+      <div class="concept-header">
+        <div class="badge">Concept 01</div>
+        <h2 class="concept-title">The Geometric Nexus</h2>
+        <p class="concept-desc">
+          <strong>Geometric IT Monogram with Integrated Negative Space.</strong> The vertical stem of the "I" and the spanning crossbeam and stem of the "T" interlock with a dynamic 45-degree architectural negative space incision. The channel between both characters acts as an active vector of energy, representing precision engineering and seamless digital continuity.
+        </p>
+        <div class="specs-grid">
+          <div class="specs-item">
+            <strong>Key Aesthetic</strong>
+            Modern geometric, high-precision, tech-native
+          </div>
+          <div class="specs-item">
+            <strong>Geometry & Golden Ratios</strong>
+            45° negative channel slice, dual-pillar footprint
+          </div>
+          <div class="specs-item">
+            <strong>Symbolism</strong>
+            "I" (Integrity / Foundation) + "T" (Technology / Expansion)
+          </div>
+          <div class="specs-item">
+            <strong>Favicon Legibility</strong>
+            Exceptional down to 16px due to high-contrast negative gap
+          </div>
+        </div>
+      </div>
+
+      <!-- Primary Horizontal Lockups -->
+      <h3 class="section-title">Primary Horizontal Lockup (Desktop Navigation, Corporate Collateral)</h3>
+      <div class="preview-grid">
+        <div class="canvas-card light">
+          <span class="card-label">Light Background (#FAF9F6)</span>
+          <img src="concept-1/svg/primary-horizontal-light.svg" alt="Concept 1 Horizontal Light">
+          <div class="asset-links">
+            <a class="asset-btn" href="concept-1/svg/primary-horizontal-light.svg" target="_blank">View SVG</a>
+            <a class="asset-btn" href="concept-1/png/primary-horizontal-light.png" target="_blank">View PNG</a>
+          </div>
+        </div>
+        <div class="canvas-card dark">
+          <span class="card-label">Dark Background (#202124)</span>
+          <img src="concept-1/svg/primary-horizontal-dark.svg" alt="Concept 1 Horizontal Dark">
+          <div class="asset-links">
+            <a class="asset-btn" href="concept-1/svg/primary-horizontal-dark.svg" target="_blank">View SVG</a>
+            <a class="asset-btn" href="concept-1/png/primary-horizontal-dark.png" target="_blank">View PNG</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stacked & Monogram Grid -->
+      <h3 class="section-title">Stacked Formats & Standalone Monograms</h3>
+      <div class="preview-grid">
+        <div class="canvas-card light">
+          <span class="card-label">Stacked Lockup (Light)</span>
+          <img src="concept-1/svg/stacked-light.svg" style="max-height: 180px;" alt="Concept 1 Stacked Light">
+        </div>
+        <div class="canvas-card dark">
+          <span class="card-label">Stacked Lockup (Dark)</span>
+          <img src="concept-1/svg/stacked-dark.svg" style="max-height: 180px;" alt="Concept 1 Stacked Dark">
+        </div>
+      </div>
+
+      <!-- Monograms & Monochrome -->
+      <div class="preview-grid" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
+        <div class="canvas-card light">
+          <span class="card-label">Monogram (Light)</span>
+          <img src="concept-1/svg/monogram-light.svg" style="max-height: 110px;" alt="Concept 1 Monogram Light">
+        </div>
+        <div class="canvas-card dark">
+          <span class="card-label">Monogram (Dark)</span>
+          <img src="concept-1/svg/monogram-dark.svg" style="max-height: 110px;" alt="Concept 1 Monogram Dark">
+        </div>
+        <div class="canvas-card dark">
+          <span class="card-label">Monogram (Pure Gold)</span>
+          <img src="concept-1/svg/monogram-gold.svg" style="max-height: 110px;" alt="Concept 1 Monogram Gold">
+        </div>
+        <div class="canvas-card pure">
+          <span class="card-label">Monochrome (Solid Black)</span>
+          <img src="concept-1/svg/monochrome-black.svg" style="max-height: 80px;" alt="Concept 1 Monochrome Black">
+        </div>
+      </div>
+
+      <!-- Scalability & Small Size Stress Test -->
+      <h3 class="section-title">Scalability & Favicon Stress-Test (Live 16px to 128px)</h3>
+      <div class="scale-strip">
+        <div class="scale-item">
+          <div class="scale-box"><img src="concept-1/png/favicon-16x16.png" width="16" height="16" alt="16px"></div>
+          <span class="scale-meta">16×16px</span>
+        </div>
+        <div class="scale-item">
+          <div class="scale-box"><img src="concept-1/png/favicon-32x32.png" width="32" height="32" alt="32px"></div>
+          <span class="scale-meta">32×32px (Favicon)</span>
+        </div>
+        <div class="scale-item">
+          <div class="scale-box"><img src="concept-1/png/favicon-64x64.png" width="64" height="64" alt="64px"></div>
+          <span class="scale-meta">64×64px (Retina)</span>
+        </div>
+        <div class="scale-item">
+          <div class="scale-box light-mode"><img src="concept-1/svg/monogram-light.svg" width="96" height="96" alt="96px"></div>
+          <span class="scale-meta">96×96px (App Icon)</span>
+        </div>
+      </div>
+
+      <!-- Browser Context Simulation -->
+      <div class="browser-mock">
+        <div class="browser-bar">
+          <div class="mock-dot"></div>
+          <div class="mock-dot"></div>
+          <div class="mock-dot"></div>
+          <div class="browser-tab">
+            <img src="concept-1/png/favicon-16x16.png" width="14" height="14" alt="tab favicon">
+            <span>IRA TECH — Digital Solutions</span>
+          </div>
+        </div>
+        <div class="browser-content">
+          <img src="concept-1/svg/primary-horizontal-light.svg" height="42" alt="Nav preview">
+          <div style="font-size: 13px; color: var(--warm-grey); font-weight: 500;">
+            Services &bull; Work &bull; About &bull; Contact [Enquire Now &rarr;]
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================================================== -->
+    <!-- CONCEPT 2 -->
+    <!-- ==================================================== -->
+    <div id="concept-2" class="concept-panel">
+      <div class="concept-header">
+        <div class="badge">Concept 02</div>
+        <h2 class="concept-title">The Continuous Horizon</h2>
+        <p class="concept-desc">
+          <strong>Elegant Minimalist IT Symbol with Custom Wordmark.</strong> A high-luxury, monoline aesthetic inspired by Swiss typography and architectural minimalism. The "I" stands as a slender column while the "T" features an extended asymmetric horizontal cantilever reaching outward to symbolize forward momentum, scalability, and "Built for Growth."
+        </p>
+        <div class="specs-grid">
+          <div class="specs-item">
+            <strong>Key Aesthetic</strong>
+            Understated luxury, minimal, refined editorial
+          </div>
+          <div class="specs-item">
+            <strong>Geometry & Proportions</strong>
+            Slender 16px strokes, asymmetric cantilever crossbar
+          </div>
+          <div class="specs-item">
+            <strong>Symbolism</strong>
+            Forward horizon line, unconstrained business growth
+          </div>
+          <div class="specs-item">
+            <strong>Favicon Legibility</strong>
+            Crisp open air-gap ensures pristine rendering on displays
+          </div>
+        </div>
+      </div>
+
+      <!-- Primary Horizontal Lockups -->
+      <h3 class="section-title">Primary Horizontal Lockup</h3>
+      <div class="preview-grid">
+        <div class="canvas-card light">
+          <span class="card-label">Light Background (#FAF9F6)</span>
+          <img src="concept-2/svg/primary-horizontal-light.svg" alt="Concept 2 Horizontal Light">
+          <div class="asset-links">
+            <a class="asset-btn" href="concept-2/svg/primary-horizontal-light.svg" target="_blank">View SVG</a>
+            <a class="asset-btn" href="concept-2/png/primary-horizontal-light.png" target="_blank">View PNG</a>
+          </div>
+        </div>
+        <div class="canvas-card dark">
+          <span class="card-label">Dark Background (#202124)</span>
+          <img src="concept-2/svg/primary-horizontal-dark.svg" alt="Concept 2 Horizontal Dark">
+          <div class="asset-links">
+            <a class="asset-btn" href="concept-2/svg/primary-horizontal-dark.svg" target="_blank">View SVG</a>
+            <a class="asset-btn" href="concept-2/png/primary-horizontal-dark.png" target="_blank">View PNG</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stacked & Monogram Grid -->
+      <h3 class="section-title">Stacked Formats & Standalone Monograms</h3>
+      <div class="preview-grid">
+        <div class="canvas-card light">
+          <span class="card-label">Stacked Lockup (Light)</span>
+          <img src="concept-2/svg/stacked-light.svg" style="max-height: 180px;" alt="Concept 2 Stacked Light">
+        </div>
+        <div class="canvas-card dark">
+          <span class="card-label">Stacked Lockup (Dark)</span>
+          <img src="concept-2/svg/stacked-dark.svg" style="max-height: 180px;" alt="Concept 2 Stacked Dark">
+        </div>
+      </div>
+
+      <!-- Monograms & Monochrome -->
+      <div class="preview-grid" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
+        <div class="canvas-card light">
+          <span class="card-label">Monogram (Light)</span>
+          <img src="concept-2/svg/monogram-light.svg" style="max-height: 110px;" alt="Concept 2 Monogram Light">
+        </div>
+        <div class="canvas-card dark">
+          <span class="card-label">Monogram (Dark)</span>
+          <img src="concept-2/svg/monogram-dark.svg" style="max-height: 110px;" alt="Concept 2 Monogram Dark">
+        </div>
+        <div class="canvas-card dark">
+          <span class="card-label">Monogram (Pure Gold)</span>
+          <img src="concept-2/svg/monogram-gold.svg" style="max-height: 110px;" alt="Concept 2 Monogram Gold">
+        </div>
+        <div class="canvas-card pure">
+          <span class="card-label">Monochrome (Solid Black)</span>
+          <img src="concept-2/svg/monochrome-black.svg" style="max-height: 80px;" alt="Concept 2 Monochrome Black">
+        </div>
+      </div>
+
+      <!-- Scalability & Small Size Stress Test -->
+      <h3 class="section-title">Scalability & Favicon Stress-Test (Live 16px to 128px)</h3>
+      <div class="scale-strip">
+        <div class="scale-item">
+          <div class="scale-box"><img src="concept-2/png/favicon-16x16.png" width="16" height="16" alt="16px"></div>
+          <span class="scale-meta">16×16px</span>
+        </div>
+        <div class="scale-item">
+          <div class="scale-box"><img src="concept-2/png/favicon-32x32.png" width="32" height="32" alt="32px"></div>
+          <span class="scale-meta">32×32px (Favicon)</span>
+        </div>
+        <div class="scale-item">
+          <div class="scale-box"><img src="concept-2/png/favicon-64x64.png" width="64" height="64" alt="64px"></div>
+          <span class="scale-meta">64×64px (Retina)</span>
+        </div>
+        <div class="scale-item">
+          <div class="scale-box light-mode"><img src="concept-2/svg/monogram-light.svg" width="96" height="96" alt="96px"></div>
+          <span class="scale-meta">96×96px (App Icon)</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================================================== -->
+    <!-- CONCEPT 3 -->
+    <!-- ==================================================== -->
+    <div id="concept-3" class="concept-panel">
+      <div class="concept-header">
+        <div class="badge">Concept 03</div>
+        <h2 class="concept-title">The Architectural Keystone</h2>
+        <p class="concept-desc">
+          <strong>Contemporary Architectural Monogram.</strong> Built with multi-planar isometric facets, interlocking keystones, and dual-tone metallic gradients (Champagne Gold `#C6A15B` + Soft Gold `#E4C98A`). Evokes structural strength, enterprise solidity, high-rise architectural cantilevers, and mission-critical reliability.
+        </p>
+        <div class="specs-grid">
+          <div class="specs-item">
+            <strong>Key Aesthetic</strong>
+            Architectural, monumental, structural enterprise power
+          </div>
+          <div class="specs-item">
+            <strong>Geometry & Facets</strong>
+            Dual-tone gold chamfer planes, interlocking mortise-and-tenon
+          </div>
+          <div class="specs-item">
+            <strong>Symbolism</strong>
+            Load-bearing stability, enterprise scalability, foundational trust
+          </div>
+          <div class="specs-item">
+            <strong>Favicon Legibility</strong>
+            Bold silhouette remains distinctly readable even at small sizes
+          </div>
+        </div>
+      </div>
+
+      <!-- Primary Horizontal Lockups -->
+      <h3 class="section-title">Primary Horizontal Lockup</h3>
+      <div class="preview-grid">
+        <div class="canvas-card light">
+          <span class="card-label">Light Background (#FAF9F6)</span>
+          <img src="concept-3/svg/primary-horizontal-light.svg" alt="Concept 3 Horizontal Light">
+          <div class="asset-links">
+            <a class="asset-btn" href="concept-3/svg/primary-horizontal-light.svg" target="_blank">View SVG</a>
+            <a class="asset-btn" href="concept-3/png/primary-horizontal-light.png" target="_blank">View PNG</a>
+          </div>
+        </div>
+        <div class="canvas-card dark">
+          <span class="card-label">Dark Background (#202124)</span>
+          <img src="concept-3/svg/primary-horizontal-dark.svg" alt="Concept 3 Horizontal Dark">
+          <div class="asset-links">
+            <a class="asset-btn" href="concept-3/svg/primary-horizontal-dark.svg" target="_blank">View SVG</a>
+            <a class="asset-btn" href="concept-3/png/primary-horizontal-dark.png" target="_blank">View PNG</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stacked & Monogram Grid -->
+      <h3 class="section-title">Stacked Formats & Standalone Monograms</h3>
+      <div class="preview-grid">
+        <div class="canvas-card light">
+          <span class="card-label">Stacked Lockup (Light)</span>
+          <img src="concept-3/svg/stacked-light.svg" style="max-height: 180px;" alt="Concept 3 Stacked Light">
+        </div>
+        <div class="canvas-card dark">
+          <span class="card-label">Stacked Lockup (Dark)</span>
+          <img src="concept-3/svg/stacked-dark.svg" style="max-height: 180px;" alt="Concept 3 Stacked Dark">
+        </div>
+      </div>
+
+      <!-- Monograms & Monochrome -->
+      <div class="preview-grid" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
+        <div class="canvas-card light">
+          <span class="card-label">Monogram (Light)</span>
+          <img src="concept-3/svg/monogram-light.svg" style="max-height: 110px;" alt="Concept 3 Monogram Light">
+        </div>
+        <div class="canvas-card dark">
+          <span class="card-label">Monogram (Dark)</span>
+          <img src="concept-3/svg/monogram-dark.svg" style="max-height: 110px;" alt="Concept 3 Monogram Dark">
+        </div>
+        <div class="canvas-card dark">
+          <span class="card-label">Monogram (Dual Gold)</span>
+          <img src="concept-3/svg/monogram-gold.svg" style="max-height: 110px;" alt="Concept 3 Monogram Gold">
+        </div>
+        <div class="canvas-card pure">
+          <span class="card-label">Monochrome (Solid Black)</span>
+          <img src="concept-3/svg/monochrome-black.svg" style="max-height: 80px;" alt="Concept 3 Monochrome Black">
+        </div>
+      </div>
+
+      <!-- Scalability & Small Size Stress Test -->
+      <h3 class="section-title">Scalability & Favicon Stress-Test (Live 16px to 128px)</h3>
+      <div class="scale-strip">
+        <div class="scale-item">
+          <div class="scale-box"><img src="concept-3/png/favicon-16x16.png" width="16" height="16" alt="16px"></div>
+          <span class="scale-meta">16×16px</span>
+        </div>
+        <div class="scale-item">
+          <div class="scale-box"><img src="concept-3/png/favicon-32x32.png" width="32" height="32" alt="32px"></div>
+          <span class="scale-meta">32×32px (Favicon)</span>
+        </div>
+        <div class="scale-item">
+          <div class="scale-box"><img src="concept-3/png/favicon-64x64.png" width="64" height="64" alt="64px"></div>
+          <span class="scale-meta">64×64px (Retina)</span>
+        </div>
+        <div class="scale-item">
+          <div class="scale-box light-mode"><img src="concept-3/svg/monogram-light.svg" width="96" height="96" alt="96px"></div>
+          <span class="scale-meta">96×96px (App Icon)</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================================================== -->
+    <!-- COMPARISON MATRIX -->
+    <!-- ==================================================== -->
+    <div id="matrix" class="concept-panel">
+      <div class="concept-header">
+        <div class="badge">Evaluation & Selection Guide</div>
+        <h2 class="concept-title">Side-by-Side Concept Comparison</h2>
+        <p class="concept-desc">
+          Compare the three design directions across key strategic brand dimensions to determine which aligns best with IRA TECH's corporate expansion goals.
+        </p>
+      </div>
+
+      <table class="comp-table">
+        <thead>
+          <tr>
+            <th>Brand Dimension</th>
+            <th>Concept 1: The Geometric Nexus</th>
+            <th>Concept 2: The Continuous Horizon</th>
+            <th>Concept 3: The Architectural Keystone</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Visual Language</strong></td>
+            <td>Interlocking negative space geometry</td>
+            <td>Asymmetric minimalist luxury cantilever</td>
+            <td>Multi-planar faceted architectural keystone</td>
+          </tr>
+          <tr>
+            <td><strong>Emotional Persona</strong></td>
+            <td>Modern, smart, high-tech, precise</td>
+            <td>Exclusive, serene, refined, visionary</td>
+            <td>Stalwart, foundational, structural, industrial luxury</td>
+          </tr>
+          <tr>
+            <td><strong>Typography Relationship</strong></td>
+            <td>Harmonizes with bold geometric headers</td>
+            <td>Pairs with elegant tracked interfaces</td>
+            <td>Anchors heavy corporate and enterprise layouts</td>
+          </tr>
+          <tr>
+            <td><strong>Small-Size Performance (16–32px)</strong></td>
+            <td>High contrast negative slit pops crisply</td>
+            <td>Slender air-gap remains distinct</td>
+            <td>Solid silhouette provides high visual mass</td>
+          </tr>
+          <tr>
+            <td><strong>Ideal Competitive Stance</strong></td>
+            <td>Cutting-edge digital product engineering</td>
+            <td>High-end digital boutique / advisory</td>
+            <td>Full-scale enterprise systems & infrastructure</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </main>
+
+  <script>
+    function switchConcept(id) {
+      document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+      document.querySelectorAll('.concept-panel').forEach(p => p.classList.remove('active'));
+      
+      const targetBtn = Array.from(document.querySelectorAll('.tab-btn')).find(b => b.getAttribute('onclick').includes(id));
+      if (targetBtn) targetBtn.classList.add('active');
+      
+      const panel = document.getElementById(id);
+      if (panel) panel.classList.add('active');
+    }
+  </script>
+</body>
+</html>
+
